@@ -1,0 +1,32 @@
+{
+  "name": "LoveMsg - Love Message Generator",
+  "short_name": "LoveMsg",
+  "description": "Free love message generator to repeat your heartfelt messages up to 10000 times",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffe0f0",
+  "theme_color": "#f06292",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["lifestyle", "social", "utilities"],
+  "screenshots": [
+    {
+      "src": "/screenshot1.png",
+      "sizes": "540x720",
+      "type": "image/png"
+    }
+  ]
+}

@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+<meta name="theme-color" content="#f06292">
+<title>Contact Us — Get in Touch | LoveMsg Support 💌</title>
+
+<!-- SEO Meta Tags -->
+<meta name="description" content="Have a question or suggestion for LoveMsg? Contact our support team. We respond within 24 hours. Email: hello@lovemsg.in | Based in Patna, Bihar, India.">
+<meta name="keywords" content="contact lovemsg, lovemsg support, feedback, collaborate, love message help, customer support, contact form">
+<meta name="author" content="LoveMsg">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://lovemsg.in/contact.html">
+
+<!-- Open Graph / Facebook -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://lovemsg.in/contact.html">
+<meta property="og:site_name" content="LoveMsg">
+<meta property="og:title" content="Contact Us — Get in Touch | LoveMsg Support">
+<meta property="og:description" content="Have a question or suggestion? Contact our support team. We respond within 24 hours.">
+<meta property="og:image" content="https://lovemsg.in/og-image.jpg">
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Contact Us — Get in Touch | LoveMsg Support">
+<meta name="twitter:description" content="Have a question or suggestion? Contact our support team. We respond within 24 hours.">
+
+<!-- Schema.org markup -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ContactPage",
+  "name": "Contact LoveMsg",
+  "description": "Get in touch with LoveMsg support team",
+  "url": "https://lovemsg.in/contact.html",
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "email": "hello@lovemsg.in",
+    "contactType": "Customer Support",
+    "areaServed": "Worldwide",
+    "availableLanguage": ["English", "Hindi"]
+  }
+}
+</script>
+
+<link rel="stylesheet" href="style.css">
+<style>
+  /* Page specific styles */
+  .page { position: relative; z-index: 10; max-width: 860px; margin: 0 auto; padding: 100px 24px 60px; }
+  .hero { text-align: center; margin-bottom: 44px; animation: fadeInDown 0.8s ease both; }
+  @keyframes fadeInDown { from { opacity: 0; transform: translateY(-20px); } to { opacity: 1; transform: translateY(0); } }
+  @keyframes fadeInUp { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: translateY(0); } }
+  @keyframes fadeInLeft { from { opacity: 0; transform: translateX(-24px); } to { opacity: 1; transform: translateX(0); } }
+  @keyframes fadeInRight { from { opacity: 0; transform: translateX(24px); } to { opacity: 1; transform: translateX(0); } }
+  .hero-badge { display: inline-block; background: rgba(255,255,255,0.65); border: 1px solid rgba(255,182,193,0.7); border-radius: 50px; padding: 6px 20px; font-size: 0.78rem; color: #e91e8c; letter-spacing: 2px; text-transform: uppercase; margin-bottom: 16px; }
+  .hero h1 { font-size: 2.6rem; color: #c2185b; text-shadow: 2px 2px 10px rgba(255,105,135,0.3); line-height: 1.2; margin-bottom: 12px; }
+  .hero p { font-size: 1rem; color: #e91e8c; opacity: 0.9; max-width: 480px; margin: 0 auto; line-height: 1.7; }
+  .divider { text-align: center; margin: 0 0 36px; font-size: 1.1rem; letter-spacing: 10px; color: #f06292; opacity: 0.6; }
+  .contact-grid { display: grid; grid-template-columns: 1fr 1.4fr; gap: 24px; margin-bottom: 32px; }
+  .info-col { display: flex; flex-direction: column; gap: 16px; animation: fadeInLeft 0.9s ease both; }
+  .info-card { background: rgba(255,255,255,0.72); backdrop-filter: blur(12px); border-radius: 20px; border: 1.5px solid rgba(255,182,193,0.55); padding: 22px 20px; transition: transform 0.3s, box-shadow 0.3s; }
+  .info-card:hover { transform: translateY(-3px); box-shadow: 0 10px 28px rgba(255,105,135,0.15); }
+  .info-card-icon { font-size: 1.8rem; margin-bottom: 10px; display: block; animation: pulseIcon 2.5s ease-in-out infinite; }
+  @keyframes pulseIcon { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.1); } }
+  .info-card h3 { font-size: 0.88rem; color: #c2185b; letter-spacing: 1px; text-transform: uppercase; margin-bottom: 6px; }
+  .info-card p, .info-card a { font-size: 0.85rem; color: #880e4f; line-height: 1.6; text-decoration: none; opacity: 0.85; }
+  .info-card a:hover { text-decoration: underline; color: #e91e8c; }
+  .social-pills { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 6px; }
+  .s-pill { display: flex; align-items: center; gap: 6px; padding: 6px 14px; border-radius: 50px; background: rgba(255,255,255,0.7); border: 1px solid rgba(255,182,193,0.6); font-size: 0.76rem; color: #c2185b; text-decoration: none; transition: all 0.25s; }
+  .s-pill:hover { background: rgba(255,182,193,0.3); transform: translateY(-2px); box-shadow: 0 4px 12px rgba(240,98,146,0.2); }
+  .s-pill svg { width: 13px; height: 13px; }
+  .form-col { animation: fadeInRight 0.9s ease both; }
+  .form-card { background: rgba(255,255,255,0.75); backdrop-filter: blur(12px); border-radius: 24px; border: 1.5px solid rgba(255,182,193,0.6); padding: 32px 28px; box-shadow: 0 8px 32px rgba(255,105,135,0.12); }
+  .form-card h2 { font-size: 1.15rem; color: #c2185b; margin-bottom: 22px; display: flex; align-items: center; gap: 8px; }
+  .form-group { margin-bottom: 18px; }
+  .form-group label { display: block; font-size: 0.78rem; color: #c2185b; letter-spacing: 1px; text-transform: uppercase; font-weight: 600; margin-bottom: 7px; }
+  .form-group input, .form-group textarea, .form-group select { width: 100%; padding: 12px 16px; border-radius: 14px; border: 1.5px solid rgba(255,182,193,0.7); background: rgba(255,255,255,0.8); font-size: 0.92rem; font-family: 'Georgia', serif; color: #880e4f; outline: none; transition: all 0.3s; }
+  .form-group input:focus, .form-group textarea:focus, .form-group select:focus { border-color: #f06292; box-shadow: 0 0 0 3px rgba(240,98,146,0.18); background: rgba(255,255,255,0.95); }
+  .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .char-count { text-align: right; font-size: 0.72rem; color: #f48fb1; margin-top: 4px; }
+  .submit-btn { width: 100%; padding: 15px; border-radius: 50px; border: none; background: linear-gradient(135deg, #f06292, #e91e8c, #c2185b); color: white; font-size: 1rem; font-family: 'Georgia', serif; letter-spacing: 1px; cursor: pointer; transition: all 0.3s; box-shadow: 0 4px 20px rgba(240,98,146,0.4); position: relative; overflow: hidden; margin-top: 4px; }
+  .success-msg { display: none; text-align: center; padding: 28px 20px; animation: fadeInUp 0.5s ease both; }
+  .faq-section { margin-bottom: 32px; animation: fadeInUp 1.1s ease both; }
+  .faq-title { font-size: 1.2rem; color: #c2185b; text-align: center; margin-bottom: 20px; }
+  .faq-item { background: rgba(255,255,255,0.72); backdrop-filter: blur(10px); border-radius: 16px; border: 1.5px solid rgba(255,182,193,0.5); margin-bottom: 12px; overflow: hidden; transition: box-shadow 0.3s; cursor: pointer; }
+  .faq-q { width: 100%; text-align: left; padding: 18px 22px; background: none; border: none; font-size: 0.92rem; font-family: 'Georgia', serif; color: #880e4f; cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+  .faq-a { max-height: 0; overflow: hidden; transition: max-height 0.35s ease, padding 0.25s; font-size: 0.86rem; color: #880e4f; line-height: 1.75; opacity: 0.85; padding: 0 22px; }
+  .faq-item.open .faq-a { max-height: 200px; padding: 0 22px 18px; }
+  .faq-arrow { font-size: 1rem; color: #f06292; transition: transform 0.3s; flex-shrink: 0; }
+  .faq-item.open .faq-arrow { transform: rotate(180deg); }
+
+  @media (max-width: 640px) {
+    .contact-grid { grid-template-columns: 1fr; }
+    .form-row { grid-template-columns: 1fr; }
+    .hero h1 { font-size: 1.9rem; }
+  }
+</style>
+</head>
+<body>
+
+<div class="cursor" id="cursor">💕</div>
+<canvas id="bg-canvas"></canvas>
+
+<nav>
+  <a class="nav-logo" href="index.html">
+    <div class="nav-logo-icon">💌</div>
+    <span class="nav-logo-text">LoveMsg</span>
+  </a>
+  <button class="menu-toggle" aria-label="Toggle navigation">
+    <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <line x1="3" y1="12" x2="21" y2="12"></line>
+      <line x1="3" y1="6" x2="21" y2="6"></line>
+      <line x1="3" y1="18" x2="21" y2="18"></line>
+    </svg>
+  </button>
+  <div class="nav-links">
+    <a class="nav-link" href="index.html">Home</a>
+    <a class="nav-link" href="about.html">About</a>
+    <a class="nav-link" href="gallery.html">Gallery</a>
+    <a class="nav-link active" href="contact.html">Contact</a>
+  </div>
+</nav>
+
+<div class="page">
+
+  <!-- Hero -->
+  <div class="hero">
+    <div class="hero-badge">💌 Get in Touch</div>
+    <h1>Say Hello,<br>We Love to Hear from You</h1>
+    <p>Have a question, suggestion, or just want to share some love? We are always here with open arms. 🌸</p>
+  </div>
+
+  <div class="divider">❤ ❀ ❤</div>
+
+  <!-- Grid -->
+  <div class="contact-grid">
+
+    <!-- Info Sidebar -->
+    <div class="info-col">
+
+      <div class="info-card">
+        <span class="info-card-icon">💌</span>
+        <h3>Email Us</h3>
+        <p><a href="mailto:hello@lovemsg.in">hello@lovemsg.in</a></p>
+        <p style="margin-top:5px; font-size:0.78rem; opacity:0.65;">We reply within 24 hours with love ❤</p>
+      </div>
+
+      <div class="info-card">
+        <span class="info-card-icon">📍</span>
+        <h3>Based In</h3>
+        <p>Patna, Bihar, India 🇮🇳</p>
+        <p style="margin-top:5px; font-size:0.78rem; opacity:0.65;">Spreading love from the heart of India</p>
+      </div>
+
+      <div class="info-card">
+        <span class="info-card-icon">🕐</span>
+        <h3>Response Time</h3>
+        <p>Mon – Sat &nbsp;·&nbsp; 9am – 9pm IST</p>
+        <p style="margin-top:5px; font-size:0.78rem; opacity:0.65;">Love has no off-days, but we rest on Sundays 😊</p>
+      </div>
+
+      <div class="info-card">
+        <span class="info-card-icon">🌸</span>
+        <h3>Follow Our Journey</h3>
+        <div class="social-pills">
+          <a class="s-pill" href="#">
+            <svg viewBox="0 0 24 24" fill="none"><rect x="2" y="2" width="20" height="20" rx="5" stroke="#c2185b" stroke-width="1.8"/><circle cx="12" cy="12" r="4.5" stroke="#c2185b" stroke-width="1.8"/><circle cx="17.5" cy="6.5" r="1" fill="#c2185b"/></svg>
+            Instagram
+          </a>
+          <a class="s-pill" href="#">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M4 4l16 16M4 20L20 4" stroke="#c2185b" stroke-width="1.8" stroke-linecap="round"/><path d="M20 4H15L4 20H9L20 4Z" stroke="#c2185b" stroke-width="1.8" stroke-linejoin="round"/></svg>
+            Twitter
+          </a>
+          <a class="s-pill" href="#">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z" stroke="#c2185b" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            Facebook
+          </a>
+          <a class="s-pill" href="#">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z" stroke="#c2185b" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            WhatsApp
+          </a>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Form -->
+    <div class="form-col">
+      <div class="form-card">
+
+        <!-- Form -->
+        <div id="formWrap">
+          <h2>✉️ Send a Message</h2>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label>💛 Your Name</label>
+              <input type="text" id="fname" placeholder="e.g. Priti" maxlength="50" />
+            </div>
+            <div class="form-group">
+              <label>📧 Email</label>
+              <input type="email" id="femail" placeholder="your@email.com" />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label>📌 Subject</label>
+            <select id="fsubject">
+              <option value="">— Choose a topic —</option>
+              <option value="feedback">💌 Feedback / Suggestion</option>
+              <option value="collab">🤝 Collaboration</option>
+              <option value="bug">🐛 Report a Bug</option>
+              <option value="love">❤ Just Sending Love</option>
+              <option value="other">💬 Other</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label>💬 Your Message</label>
+            <textarea id="fmessage" rows="5" placeholder="Write anything... we love reading your thoughts 🌸" maxlength="500" oninput="updateCount()"></textarea>
+            <div class="char-count"><span id="charNum">0</span> / 500</div>
+          </div>
+
+          <div class="form-group" style="display:flex; align-items:center; gap:10px; margin-bottom:8px;">
+            <input type="checkbox" id="fagree" style="width:18px;height:18px;accent-color:#c2185b;cursor:pointer;" />
+            <label for="fagree" style="font-size:0.8rem; text-transform:none; letter-spacing:0; font-weight:400; cursor:pointer; color:#880e4f; opacity:0.85;">I agree to receive a lovely reply from LoveMsg 💕</label>
+          </div>
+
+          <button class="submit-btn" id="submitBtn" onclick="submitForm()">
+            💌 Send With Love
+          </button>
+        </div>
+
+        <!-- Success -->
+        <div class="success-msg" id="successMsg">
+          <span class="s-icon">💝</span>
+          <h3>Message Delivered! 🌸</h3>
+          <p>Thank you for reaching out. Your words have landed safely in our hearts. We will get back to you very soon with all the love we have. ❤</p>
+          <button onclick="resetForm()" style="margin-top:22px; padding:12px 32px; border-radius:50px; border:1.5px solid rgba(255,182,193,0.7); background:rgba(255,255,255,0.8); color:#c2185b; font-size:0.88rem; font-family:'Georgia',serif; cursor:pointer; transition:all 0.25s;">
+            💌 Send Another Message
+          </button>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+
+  <!-- FAQ -->
+  <div class="faq-section">
+    <h2 class="faq-title">💬 Frequently Asked Questions</h2>
+
+    <div class="faq-item" onclick="toggleFaq(this)">
+      <button class="faq-q">
+        <span class="faq-q-text">❤ Is LoveMsg completely free to use?</span>
+        <span class="faq-arrow">▾</span>
+      </button>
+      <div class="faq-a">Yes! LoveMsg is 100% free, always has been and always will be. Love should have no price tag. Write as many messages as your heart desires — no limits, no ads, no fees.</div>
+    </div>
+
+    <div class="faq-item" onclick="toggleFaq(this)">
+      <button class="faq-q">
+        <span class="faq-q-text">💌 Can I suggest a quote for the Gallery?</span>
+        <span class="faq-arrow">▾</span>
+      </button>
+      <div class="faq-a">Absolutely! We love receiving beautiful quotes from our community. Just use the contact form above with subject "Feedback / Suggestion" and share your favourite line. If it speaks to hearts, we will add it to the gallery with love.</div>
+    </div>
+
+    <div class="faq-item" onclick="toggleFaq(this)">
+      <button class="faq-q">
+        <span class="faq-q-text">🔒 Is my data safe here?</span>
+        <span class="faq-arrow">▾</span>
+      </button>
+      <div class="faq-a">We do not store or share any personal data. The messages you write stay on your device. Your privacy means everything to us — just like a love letter, some things are meant only for you.</div>
+    </div>
+
+    <div class="faq-item" onclick="toggleFaq(this)">
+      <button class="faq-q">
+        <span class="faq-q-text">🌸 How do I copy messages to send to someone?</span>
+        <span class="faq-arrow">▾</span>
+      </button>
+      <div class="faq-a">After generating your messages on the Home page, simply click the "Copy All" button. All your numbered messages will be copied to your clipboard instantly. Then paste them anywhere — WhatsApp, Instagram, a love note, wherever love travels.</div>
+    </div>
+
+    <div class="faq-item" onclick="toggleFaq(this)">
+      <button class="faq-q">
+        <span class="faq-q-text">🤝 Can we collaborate or partner with LoveMsg?</span>
+        <span class="faq-arrow">▾</span>
+      </button>
+      <div class="faq-a">We are always open to creative collaborations with fellow romantics, writers, artists, and brands that believe in spreading love. Reach out via the form above with subject "Collaboration" and let us create something beautiful together.</div>
+    </div>
+
+  </div>
+
+</div>
+
+<!-- Footer -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-hearts" id="footerHearts"></div>
+    <div class="social-row">
+      <a class="soc-btn" href="#" title="Instagram">
+        <svg viewBox="0 0 24 24" fill="none"><rect x="2" y="2" width="20" height="20" rx="5" stroke="#c2185b" stroke-width="1.8"/><circle cx="12" cy="12" r="4.5" stroke="#c2185b" stroke-width="1.8"/><circle cx="17.5" cy="6.5" r="1" fill="#c2185b"/></svg>
+      </a>
+      <a class="soc-btn" href="#" title="Twitter">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M4 4l16 16M4 20L20 4" stroke="#c2185b" stroke-width="1.8" stroke-linecap="round"/><path d="M20 4H15L4 20H9L20 4Z" stroke="#c2185b" stroke-width="1.8" stroke-linejoin="round"/></svg>
+      </a>
+      <a class="soc-btn" href="#" title="Facebook">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z" stroke="#c2185b" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+      <a class="soc-btn" href="#" title="WhatsApp">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z" stroke="#c2185b" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+      <a class="soc-btn" href="#" title="YouTube">
+        <svg viewBox="0 0 24 24" fill="none"><rect x="2" y="5" width="20" height="14" rx="4" stroke="#c2185b" stroke-width="1.8"/><polygon points="10,9 16,12 10,15" fill="#c2185b"/></svg>
+      </a>
+    </div>
+    <p class="footer-text">made with <span class="footer-heart-icon">❤</span> for all the lovers</p>
+    <p class="footer-sub">spread love, one message at a time 🌸</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+<script>
+// ── FAQ Toggle ──────────────────────────────────────────────────────────────
+function toggleFaq(el) {
+  const isOpen = el.classList.contains('open');
+  document.querySelectorAll('.faq-item').forEach(item => item.classList.remove('open'));
+  if (!isOpen) el.classList.add('open');
+}
+
+// ── Form Logic ───────────────────────────────────────────────────────────────
+function updateCount() {
+  const msg = document.getElementById('fmessage').value;
+  document.getElementById('charNum').textContent = msg.length;
+}
+
+function submitForm() {
+  const name = document.getElementById('fname').value.trim();
+  const email = document.getElementById('femail').value.trim();
+  const sub = document.getElementById('fsubject').value;
+  const msg = document.getElementById('fmessage').value.trim();
+  const ok = document.getElementById('fagree').checked;
+
+  if (!name || !email || !sub || !msg || !ok) {
+    alert("Please fill all fields and agree to the terms to send your love! 🌸");
+    return;
+  }
+
+  const btn = document.getElementById('submitBtn');
+  btn.disabled = true;
+  btn.textContent = "🚀 Sending Love...";
+
+  // Simulate API call
+  setTimeout(() => {
+    document.getElementById('formWrap').style.display = 'none';
+    document.getElementById('successMsg').style.display = 'block';
+  }, 1500);
+}
+
+function resetForm() {
+  document.getElementById('formWrap').style.display = 'block';
+  document.getElementById('successMsg').style.display = 'none';
+  document.getElementById('fname').value = '';
+  document.getElementById('femail').value = '';
+  document.getElementById('fsubject').value = '';
+  document.getElementById('fmessage').value = '';
+  document.getElementById('fagree').checked = false;
+  document.getElementById('submitBtn').disabled = false;
+  document.getElementById('submitBtn').textContent = "💌 Send With Love";
+  updateCount();
+}
+</script>
+</body>
+</html>
+</body>
+</html>

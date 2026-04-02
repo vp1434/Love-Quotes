@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+<meta name="theme-color" content="#f06292">
+<title>Love Quotes & Romantic Poems Gallery | 100+ Beautiful Messages | LoveMsg 💌</title>
+
+<!-- SEO Meta Tags -->
+<meta name="description" content="Explore 100+ beautiful love quotes, romantic poems, and heartfelt messages. Find the perfect words for your loved ones. Copy, share, and express your feelings with our curated collection.">
+<meta name="keywords" content="love quotes, romantic poems, love messages, heartfelt quotes, romantic quotes, love poetry, sweet messages, missing you quotes, forever love quotes, romantic gallery">
+<meta name="author" content="LoveMsg">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://lovemsg.in/gallery.html">
+
+<!-- Open Graph / Facebook -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://lovemsg.in/gallery.html">
+<meta property="og:site_name" content="LoveMsg">
+<meta property="og:title" content="Love Quotes & Romantic Poems Gallery | 100+ Beautiful Messages">
+<meta property="og:description" content="Explore our curated collection of love quotes, romantic poems, and heartfelt messages. Find the perfect words for your loved ones.">
+<meta property="og:image" content="https://lovemsg.in/og-image.jpg">
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Love Quotes & Romantic Poems Gallery | 100+ Beautiful Messages">
+<meta name="twitter:description" content="Explore our curated collection of love quotes, romantic poems, and heartfelt messages.">
+
+<!-- Schema.org markup -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": "Love Quotes & Poems Gallery",
+  "description": "A curated collection of love quotes, romantic poems, and heartfelt messages",
+  "url": "https://lovemsg.in/gallery.html"
+}
+</script>
+
+<link rel="stylesheet" href="style.css">
+<style>
+  /* Page specific styles */
+  .page { position: relative; z-index: 10; max-width: 1000px; margin: 0 auto; padding: 100px 24px 60px; }
+  .hero { text-align: center; margin-bottom: 40px; animation: fadeInDown 0.8s ease both; }
+  @keyframes fadeInDown { from { opacity: 0; transform: translateY(-20px); } to { opacity: 1; transform: translateY(0); } }
+  @keyframes fadeInUp { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: translateY(0); } }
+  .hero-badge { display: inline-block; background: rgba(255,255,255,0.65); border: 1px solid rgba(255,182,193,0.7); border-radius: 50px; padding: 6px 20px; font-size: 0.78rem; color: #e91e8c; letter-spacing: 2px; text-transform: uppercase; margin-bottom: 16px; }
+  .hero h1 { font-size: 2.6rem; color: #c2185b; text-shadow: 2px 2px 10px rgba(255,105,135,0.3); line-height: 1.2; margin-bottom: 12px; }
+  .hero p { font-size: 1rem; color: #e91e8c; opacity: 0.9; letter-spacing: 0.5px; }
+  .filter-bar { display: flex; justify-content: center; flex-wrap: wrap; gap: 10px; margin-bottom: 36px; animation: fadeInUp 0.9s ease both; }
+  .filter-btn { padding: 9px 22px; border-radius: 50px; border: 1.5px solid rgba(255,182,193,0.7); background: rgba(255,255,255,0.6); color: #c2185b; font-size: 0.82rem; font-family: 'Georgia', serif; cursor: pointer; transition: all 0.25s; letter-spacing: 0.5px; backdrop-filter: blur(8px); }
+  .filter-btn.active { background: linear-gradient(135deg, #f06292, #c2185b); color: white; border-color: transparent; box-shadow: 0 4px 14px rgba(240,98,146,0.4); transform: translateY(-2px); }
+  .search-wrap { display: flex; justify-content: center; margin-bottom: 32px; animation: fadeInUp 0.95s ease both; }
+  .search-box { width: 100%; max-width: 460px; padding: 13px 22px 13px 46px; border-radius: 50px; border: 1.5px solid rgba(255,182,193,0.7); background: rgba(255,255,255,0.7); backdrop-filter: blur(10px); font-size: 0.92rem; font-family: 'Georgia', serif; color: #880e4f; outline: none; transition: all 0.3s; }
+  .search-wrap-inner { position: relative; width: 100%; max-width: 460px; }
+  .search-icon { position: absolute; left: 17px; top: 50%; transform: translateY(-50%); font-size: 16px; pointer-events: none; }
+  .gallery-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 20px; animation: fadeInUp 1s ease both; }
+  .q-card { background: rgba(255,255,255,0.75); backdrop-filter: blur(12px); border-radius: 22px; border: 1.5px solid rgba(255,182,193,0.55); padding: 28px 24px 22px; display: flex; flex-direction: column; gap: 14px; transition: transform 0.3s, box-shadow 0.3s; position: relative; overflow: hidden; animation: cardIn 0.5s ease both; cursor: default; }
+  @keyframes cardIn { from { opacity: 0; transform: scale(0.92) translateY(12px); } to { opacity: 1; transform: scale(1) translateY(0); } }
+  .q-card.cat-love::before    { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 4px; background: linear-gradient(90deg, #f06292, #e91e8c); }
+  .q-card.cat-miss::before    { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 4px; background: linear-gradient(90deg, #ab47bc, #7b1fa2); }
+  .q-card.cat-forever::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 4px; background: linear-gradient(90deg, #ef5350, #c62828); }
+  .q-card.cat-sweet::before   { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 4px; background: linear-gradient(90deg, #ff8a65, #f4511e); }
+  .q-card.cat-poem::before    { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 4px; background: linear-gradient(90deg, #26c6da, #0097a7); }
+  .q-card:hover { transform: translateY(-6px) scale(1.015); box-shadow: 0 16px 40px rgba(255,105,135,0.2); }
+  .q-cat-badge { font-size: 0.7rem; padding: 4px 12px; border-radius: 20px; letter-spacing: 1px; text-transform: uppercase; font-weight: 600; }
+  .cat-love .q-cat-badge { background: #fce4ec; color: #c2185b; }
+  .q-like-btn { background: none; border: none; cursor: pointer; font-size: 1.3rem; transition: transform 0.2s; }
+  .q-like-btn.liked { animation: heartPop 0.35s ease; }
+  @keyframes heartPop { 0% { transform: scale(1); } 50% { transform: scale(1.5); } 100% { transform: scale(1); } }
+  .q-text { font-size: 0.95rem; color: #880e4f; line-height: 1.75; flex: 1; font-style: italic; }
+  .q-text-open { font-size: 1.8rem; color: #f06292; line-height: 0.5; display: block; margin-bottom: 4px; }
+  .q-author { font-size: 0.75rem; color: #e91e8c; letter-spacing: 1px; opacity: 0.8; padding-top: 8px; border-top: 1px dashed rgba(255,182,193,0.5); }
+  .q-actions { display: flex; gap: 8px; }
+  .q-action-btn { flex: 1; padding: 8px; border-radius: 12px; border: 1px solid rgba(255,182,193,0.6); background: rgba(255,255,255,0.6); color: #c2185b; font-size: 0.75rem; font-family: 'Georgia', serif; cursor: pointer; transition: all 0.25s; }
+  .count-bar { text-align: center; font-size: 0.8rem; color: #e91e8c; margin-bottom: 18px; letter-spacing: 0.5px; opacity: 0.85; }
+  .divider { text-align: center; margin: 20px 0 32px; font-size: 1.1rem; letter-spacing: 10px; color: #f06292; opacity: 0.6; }
+  .lightbox { position: fixed; inset: 0; z-index: 500; background: rgba(255,192,203,0.35); backdrop-filter: blur(18px); display: flex; align-items: center; justify-content: center; padding: 24px; opacity: 0; pointer-events: none; transition: opacity 0.3s; }
+  .lightbox.open { opacity: 1; pointer-events: all; }
+  .lb-card { background: rgba(255,255,255,0.92); border-radius: 28px; border: 2px solid rgba(255,182,193,0.7); padding: 44px 40px 36px; max-width: 500px; width: 100%; text-align: center; box-shadow: 0 24px 60px rgba(255,105,135,0.25); position: relative; transform: scale(0.85); transition: transform 0.3s; }
+  .lightbox.open .lb-card { transform: scale(1); }
+  .lb-close { position: absolute; top: 16px; right: 20px; background: none; border: none; font-size: 1.4rem; cursor: pointer; color: #c2185b; }
+  .lb-text { font-size: 1.15rem; color: #880e4f; line-height: 1.85; font-style: italic; margin-bottom: 18px; }
+  .lb-btn { display: inline-block; padding: 12px 36px; border-radius: 50px; border: none; background: linear-gradient(135deg, #f06292, #c2185b); color: white; cursor: pointer; text-decoration: none; }
+
+  @media (max-width: 600px) {
+    .gallery-grid { grid-template-columns: 1fr; }
+    .hero h1 { font-size: 1.9rem; }
+  }
+</style>
+</head>
+<body>
+
+<div class="cursor" id="cursor">💕</div>
+<canvas id="bg-canvas"></canvas>
+
+<nav>
+  <a class="nav-logo" href="index.html">
+    <div class="nav-logo-icon">💌</div>
+    <span class="nav-logo-text">LoveMsg</span>
+  </a>
+  <button class="menu-toggle" aria-label="Toggle navigation">
+    <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <line x1="3" y1="12" x2="21" y2="12"></line>
+      <line x1="3" y1="6" x2="21" y2="6"></line>
+      <line x1="3" y1="18" x2="21" y2="18"></line>
+    </svg>
+  </button>
+  <div class="nav-links">
+    <a class="nav-link" href="index.html">Home</a>
+    <a class="nav-link" href="about.html">About</a>
+    <a class="nav-link active" href="gallery.html">Gallery</a>
+    <a class="nav-link" href="contact.html">Contact</a>
+  </div>
+</nav>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox">
+  <div class="lb-card">
+    <button class="lb-close" onclick="closeLightbox()">✕</button>
+    <span class="lb-icon" id="lb-icon"></span>
+    <p class="lb-text" id="lb-text"></p>
+    <p class="lb-author" id="lb-author"></p>
+    <a class="lb-btn" href="index.html">💌 Use This Message</a>
+  </div>
+</div>
+
+<div class="page">
+
+  <div class="hero">
+    <div class="hero-badge">🌸 Love Gallery</div>
+    <h1>A Garden of<br>Beautiful Words</h1>
+    <p>Explore heartfelt quotes, poems & messages — find the one that speaks your heart 💕</p>
+  </div>
+
+  <div class="divider">❤ ❀ ❤</div>
+
+  <!-- Search -->
+  <div class="search-wrap">
+    <div class="search-wrap-inner">
+      <span class="search-icon">🔍</span>
+      <input class="search-box" id="searchBox" type="text" placeholder="Search for a feeling... e.g. moon, forever, smile" oninput="filterCards()" />
+    </div>
+  </div>
+
+  <!-- Filter Buttons -->
+  <div class="filter-bar">
+    <button class="filter-btn active" onclick="setFilter('all', this)">🌸 All</button>
+    <button class="filter-btn" onclick="setFilter('love', this)">❤ Love</button>
+    <button class="filter-btn" onclick="setFilter('miss', this)">💜 Missing You</button>
+    <button class="filter-btn" onclick="setFilter('forever', this)">♾ Forever</button>
+    <button class="filter-btn" onclick="setFilter('sweet', this)">🍬 Sweet</button>
+    <button class="filter-btn" onclick="setFilter('poem', this)">🌊 Poetic</button>
+  </div>
+
+  <div class="count-bar" id="countBar"></div>
+
+  <!-- Gallery Grid -->
+  <div class="gallery-grid" id="galleryGrid"></div>
+
+</div>
+
+<!-- Footer -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-hearts" id="footerHearts"></div>
+    <div class="social-row">
+      <a class="soc-btn" href="#" title="Instagram">
+        <svg viewBox="0 0 24 24" fill="none"><rect x="2" y="2" width="20" height="20" rx="5" stroke="#c2185b" stroke-width="1.8"/><circle cx="12" cy="12" r="4.5" stroke="#c2185b" stroke-width="1.8"/><circle cx="17.5" cy="6.5" r="1" fill="#c2185b"/></svg>
+      </a>
+      <a class="soc-btn" href="#" title="Twitter">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M4 4l16 16M4 20L20 4" stroke="#c2185b" stroke-width="1.8" stroke-linecap="round"/><path d="M20 4H15L4 20H9L20 4Z" stroke="#c2185b" stroke-width="1.8" stroke-linejoin="round"/></svg>
+      </a>
+      <a class="soc-btn" href="#" title="Facebook">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z" stroke="#c2185b" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+      <a class="soc-btn" href="#" title="WhatsApp">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z" stroke="#c2185b" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+      <a class="soc-btn" href="#" title="YouTube">
+        <svg viewBox="0 0 24 24" fill="none"><rect x="2" y="5" width="20" height="14" rx="4" stroke="#c2185b" stroke-width="1.8"/><polygon points="10,9 16,12 10,15" fill="#c2185b"/></svg>
+      </a>
+    </div>
+    <p class="footer-text">made with <span class="footer-heart-icon">❤</span> for all the lovers</p>
+    <p class="footer-sub">spread love, one message at a time 🌸</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+<script>
+// ── Data ──────────────────────────────────────────────────────────────────────
+const quotes = [
+  { cat:'love', icon:'💌', text:'You are the reason I smile even when I have nothing to smile about. My heart found its home the moment it found you.', author:'— A Hopeless Romantic' },
+  { cat:'love', icon:'❤', text:'Loving you is the easiest thing I have ever done, and the most beautiful thing that has ever happened to me.', author:'— Anonymous' },
+  { cat:'love', icon:'💕', text:'Every love song, every poem, every heartbeat — they all have your name written somewhere between the lines.', author:'— Unknown' },
+  { cat:'love', icon:'🌹', text:'You walked into my life and suddenly all the colours became brighter, all the sounds became music.', author:'— A Dreamer' },
+  { cat:'love', icon:'💗', text:'I never believed in magic until I looked into your eyes and felt the whole universe rearrange itself for us.', author:'— Anonymous' },
+  { cat:'love', icon:'🌸', text:'If I had to choose between breathing and loving you, I would use my last breath to tell you — I love you.', author:'— Unknown' },
+
+  { cat:'miss', icon:'🌙', text:'Distance means so little when someone means so much. I carry you with me everywhere — in every sunset, in every star.', author:'— Anonymous' },
+  { cat:'miss', icon:'💜', text:'Missing you is my heart\'s way of reminding me how lucky I am to have someone so worth missing.', author:'— Unknown' },
+  { cat:'miss', icon:'🌟', text:'The space between us is filled with all the words I am saving to whisper when you are near again.', author:'— A Longing Soul' },
+  { cat:'miss', icon:'🕊', text:'Even the moon looks incomplete without you here. Come back soon — my arms have been empty far too long.', author:'— Anonymous' },
+  { cat:'miss', icon:'🌫', text:'I close my eyes and I am right there with you. That is the magic of loving someone — they live inside your mind forever.', author:'— Unknown' },
+
+  { cat:'forever', icon:'♾', text:'Not a thousand lifetimes would be enough to love you fully — so let us promise each other eternity and even then, some more.', author:'— Anonymous' },
+  { cat:'forever', icon:'💍', text:'In every lifetime, in every universe, in every version of reality — I choose you. Always. Without hesitation.', author:'— Unknown' },
+  { cat:'forever', icon:'🕰', text:'Time may change everything around us, but it will never change the way my heart beats only for you.', author:'— A Faithful Heart' },
+  { cat:'forever', icon:'🌏', text:'I want to grow old with you, watch sunsets turn to stars, and fall in love with you over and over again.', author:'— Anonymous' },
+  { cat:'forever', icon:'⭐', text:'You are not just my love — you are my home, my safe place, my forever. And I never want to leave.', author:'— Unknown' },
+
+  { cat:'sweet', icon:'🍓', text:'Good morning, my love. I hope today treats you as gently and beautifully as you deserve to be treated.', author:'— Anonymous' },
+  { cat:'sweet', icon:'🧁', text:'You make ordinary moments feel like the most extraordinary adventures. Life is just better with you in it.', author:'— A Smiling Heart' },
+  { cat:'sweet', icon:'🌻', text:'Thank you for being the sunshine on my cloudy days, the calm in my storms, the laughter in my silence.', author:'— Unknown' },
+  { cat:'sweet', icon:'🍬', text:'You are my favourite notification, my favourite distraction, and my absolute favourite person in the world.', author:'— Anonymous' },
+  { cat:'sweet', icon:'🌈', text:'Every day with you is a gift I never knew I needed. I am so grateful the universe decided to bring us together.', author:'— Unknown' },
+  { cat:'sweet', icon:'☕', text:'You are the warmth in my mornings, the peace in my evenings, and the dream in between. I love you endlessly.', author:'— A Happy Soul' },
+
+  { cat:'poem', icon:'🌊', text:'Like the ocean finds the shore in every wave, my love for you returns — constant, endless, and always finding its way home to you.', author:'— A Poetic Heart' },
+  { cat:'poem', icon:'🎋', text:'You are the poem I never knew how to write, the melody I could not find the words for — until now, until you.', author:'— Anonymous' },
+  { cat:'poem', icon:'🌷', text:'Between your heartbeats and mine, a universe was born — quiet, luminous, filled with the language only lovers understand.', author:'— Unknown' },
+  { cat:'poem', icon:'🦋', text:'Love is the light that does not need the sun. It lives in your laughter, your touch, your name whispered in the dark.', author:'— A Night Dreamer' },
+  { cat:'poem', icon:'🌺', text:'If love were a season, you would be the whole year — the bloom of spring, the warmth of summer, the gold of autumn, the peace of winter.', author:'— Anonymous' },
+  { cat:'poem', icon:'🍃', text:'My love for you is not a feeling that comes and goes — it is the ground beneath my feet, always there, holding everything up.', author:'— Unknown' },
+];
+
+let activeFilter = 'all';
+let likedCards = new Set(JSON.parse(localStorage.getItem('lm_liked') || '[]'));
+
+// ── Gallery Logic ────────────────────────────────────────────────────────────
+function renderCards() {
+  const grid = document.getElementById('galleryGrid');
+  if(!grid) return;
+  const search = document.getElementById('searchBox').value.toLowerCase().trim();
+  const filtered = quotes.filter((q, i) => {
+    const catMatch = activeFilter === 'all' || q.cat === activeFilter;
+    const textMatch = !search || q.text.toLowerCase().includes(search) || q.author.toLowerCase().includes(search);
+    return catMatch && textMatch;
+  });
+
+  document.getElementById('countBar').textContent =
+    filtered.length === quotes.length
+      ? `✨ ${quotes.length} love messages in the gallery`
+      : `💕 Showing ${filtered.length} of ${quotes.length} messages`;
+
+  grid.innerHTML = '';
+
+  if (filtered.length === 0) {
+    grid.innerHTML = `<div class="empty-state"><span class="e-icon">💔</span>No messages found. Try a different search or category.</div>`;
+    return;
+  }
+
+  filtered.forEach((q, fi) => {
+    const origIdx = quotes.indexOf(q);
+    const liked = likedCards.has(origIdx);
+    const card = document.createElement('div');
+    card.className = `q-card cat-${q.cat}`;
+    card.style.animationDelay = (fi * 60) + 'ms';
+    card.innerHTML = `
+      <div class="q-card-top">
+        <span class="q-cat-badge">${catLabel(q.cat)}</span>
+        <button class="q-like-btn ${liked ? 'liked' : ''}" onclick="toggleLike(${origIdx}, this)" title="Like">${liked ? '❤' : '🤍'}</button>
+      </div>
+      <div class="q-icon">${q.icon}</div>
+      <p class="q-text"><span class="q-text-open">"</span>${q.text}"</p>
+      <p class="q-author">${q.author}</p>
+      <div class="q-actions">
+        <button class="q-action-btn" onclick="copyQuote(${origIdx}, this)">📋 Copy</button>
+        <button class="q-action-btn" onclick="openLightbox(${origIdx})">🔍 View</button>
+        <button class="q-action-btn" onclick="useQuote(${origIdx})">💌 Use</button>
+      </div>
+    `;
+    grid.appendChild(card);
+  });
+}
+
+function catLabel(cat) {
+  const map = { love:'❤ Love', miss:'💜 Missing', forever:'♾ Forever', sweet:'🍬 Sweet', poem:'🌊 Poetic' };
+  return map[cat] || cat;
+}
+
+function setFilter(cat, btn) {
+  activeFilter = cat;
+  document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  renderCards();
+}
+
+function filterCards() { renderCards(); }
+
+function toggleLike(idx, btn) {
+  if (likedCards.has(idx)) {
+    likedCards.delete(idx);
+    btn.textContent = '🤍';
+    btn.classList.remove('liked');
+  } else {
+    likedCards.add(idx);
+    btn.textContent = '❤';
+    btn.classList.add('liked');
+  }
+  localStorage.setItem('lm_liked', JSON.stringify([...likedCards]));
+}
+
+function openLightbox(idx) {
+  const q = quotes[idx];
+  document.getElementById('lb-icon').textContent = q.icon;
+  document.getElementById('lb-text').textContent = `"${q.text}"`;
+  document.getElementById('lb-author').textContent = q.author;
+  document.getElementById('lightbox').classList.add('open');
+}
+
+function closeLightbox() {
+  document.getElementById('lightbox').classList.remove('open');
+}
+
+document.getElementById('lightbox').addEventListener('click', function(e) {
+  if (e.target === this) closeLightbox();
+});
+
+function copyQuote(idx, btn) {
+  const text = `"${quotes[idx].text}" ${quotes[idx].author}`;
+  const orig = btn.textContent;
+  function done() {
+    btn.textContent = '✅ Copied!'; btn.classList.add('copied');
+    setTimeout(() => { btn.textContent = orig; btn.classList.remove('copied'); }, 1800);
+  }
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(text).then(done).catch(() => fallback(text, done));
+  } else { fallback(text, done); }
+}
+
+function fallback(text, cb) {
+  const ta = document.createElement('textarea');
+  ta.value = text; ta.style.cssText = 'position:fixed;opacity:0;top:0;left:0;';
+  document.body.appendChild(ta); ta.focus(); ta.select();
+  try { document.execCommand('copy'); } catch(e){}
+  document.body.removeChild(ta); cb();
+}
+
+function useQuote(idx) {
+  sessionStorage.setItem('lm_prefill', quotes[idx].text);
+  window.location.href = 'index.html';
+}
+
+// Initial render
+window.addEventListener('load', renderCards);
+</script>
+</body>
+</html>
